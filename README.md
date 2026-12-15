@@ -1,6 +1,8 @@
 # Houseplant Finally Speaks
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/c/u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44)
+[![make.fun · u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44)
+[![rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44/janiyabautista613/houseplant-finally-dec15b/rank.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44)
+[![reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44/janiyabautista613/houseplant-finally-dec15b/reward.svg)](https://make.fun/bounty/u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44?utm_source=github&utm_medium=readme&utm_campaign=u-nenkmaulana98-ops-one-line-your-houseplant-finally-06c67b44)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 Entry for the make.fun bounty **"One Line: Your Houseplant Finally Speaks"**
